@@ -7,9 +7,10 @@
 import ActionButton from './ActionButton5';
 
 export default function ButtonContainer() {
-  const handleAction = (label) => {
-    console.info(`[Practice 5 Event] ActionButton clicked: "${label}"`);
-  };
+const handleAction = (label) => {
+  console.info(`[Practice 5 Event] ActionButton clicked: "${label}"`);
+  alert(`ActionButton clicked: "${label}"`);
+};
 
   return (
     <div className="space-y-2">

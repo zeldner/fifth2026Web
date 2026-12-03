@@ -1,0 +1,9 @@
+
+ RUN  v5.1.2 C:/braude/Web/ex4/fifth2026Web/my-app
+
+
+ Test Files  21 passed (21)
+      Tests  200 passed (200)
+   Start at  05:48:08
+   Duration  2.29s (environment 70%, setup 23%, import 3%, tests 3%, worker 1%)
+

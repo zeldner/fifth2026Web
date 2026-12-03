@@ -1,0 +1,212 @@
+
+ RUN  v5.1.2 C:/braude/Web/ex4/fifth2026Web/my-app
+
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > renders nav element with correct aria-label 57ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > renders empty navigation with no items 2ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > renders menu items from items array 5ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > highlights active link with aria-current="page" 2ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > does not set aria-current for inactive links 2ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > applies active styling to active link 2ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > applies inactive styling to inactive link 2ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > defaults activePath to "/" 1ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > renders all menu items with correct href 2ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > renders unordered list 2ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > applies nav styling classes 1ms
+ ✓ src/components/firstT/DynamicMenu10.test.jsx > DynamicMenu10 > applies ul flexbox classes 2ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders form with heading 63ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders form element 3ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders three labeled input fields 6ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders register submit button 9ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders with Full Name input having name attribute 6ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders with Email input having name attribute 2ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders with Password input having name attribute 3ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders with correct input autoComplete attributes 5ms
+stdout | src/components/firstT/FormExample7.test.jsx > FormExample7 > submits form without crashing
+[Practice 5 Form Submit] { fullName: '', email: '', password: '' }
+
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders with all inputs marked as required 5ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders form with correct styling classes 3ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > renders button with submit type 4ms
+ ✓ src/components/firstT/FormExample7.test.jsx > FormExample7 > submits form without crashing 7ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > renders text when isVisible is true 20ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > renders nothing when isVisible is false 2ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > defaults to hidden when isVisible prop not provided 2ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > renders with correct styling when visible 2ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > renders paragraph element when visible 2ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > shows no paragraph when isVisible is false 1ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > updates visibility when prop changes 4ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > renders with truthy value as true 2ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > renders with empty string as false 2ms
+ ✓ src/components/firstT/ToggleableText8.test.jsx > ToggleableText8 > maintains min height container 2ms
+ ✓ src/components/firstT/ItemListContainer6.test.jsx > ItemListContainer6 > renders without crashing 20ms
+ ✓ src/components/firstT/ItemListContainer6.test.jsx > ItemListContainer6 > renders with correct title 43ms
+ ✓ src/components/firstT/ItemListContainer6.test.jsx > ItemListContainer6 > renders all fruit items 3ms
+ ✓ src/components/firstT/ItemListContainer6.test.jsx > ItemListContainer6 > renders fruit items in list form 2ms
+ ✓ src/components/firstT/ItemListContainer6.test.jsx > ItemListContainer6 > composes ItemList component correctly 4ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders with default title when not provided 58ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders with custom title 4ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders empty state when items array is empty 4ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders empty state with default items array 2ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders all items as list items 3ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders unordered list with correct role 3ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders each item as list item 2ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > applies list styling classes 2ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > renders with both custom title and items 3ms
+ ✓ src/components/firstT/ItemList6.test.jsx > ItemList6 > applies white background and border styling 1ms
+ ✓ src/components/firstT/GreetingJS2.test.jsx > GreetingJS2 > renders with provided name and role props 21ms
+ ✓ src/components/firstT/GreetingJS2.test.jsx > GreetingJS2 > displays welcome message 3ms
+ ✓ src/components/firstT/GreetingJS2.test.jsx > GreetingJS2 > shows role label correctly 3ms
+ ✓ src/components/firstT/GreetingJS2.test.jsx > GreetingJS2 > renders correctly with different names 5ms
+ ✓ src/components/firstT/HelloWorldJS1.test.jsx > HelloWorldJS1 > renders without crashing 20ms
+ ✓ src/components/firstT/HelloWorldJS1.test.jsx > HelloWorldJS1 > renders heading with correct text 45ms
+ ✓ src/components/firstT/HelloWorldJS1.test.jsx > HelloWorldJS1 > renders descriptive paragraph 3ms
+ ✓ src/components/firstT/HelloWorldJS1.test.jsx > HelloWorldJS1 > applies correct CSS classes for styling 2ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders with title prop 58ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders children inside card 4ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders subtitle when provided 2ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > does not render subtitle when not provided 2ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders footer when provided 2ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > does not render footer when not provided 2ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders section element 1ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders header element 1ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders footer element when footer prop provided 1ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > applies correct styling classes to section 2ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders multiple children 2ms
+ ✓ src/components/firstT/CardWrapper11.test.jsx > CardWrapper11 > renders with header, content, and footer sections 1ms
+ ✓ src/components/firstT/UserList4.test.jsx > UserList4 > renders empty state when no users provided 19ms
+ ✓ src/components/firstT/UserList4.test.jsx > UserList4 > renders empty state with default empty array 3ms
+ ✓ src/components/firstT/UserList4.test.jsx > UserList4 > renders grid with user cards 5ms
+ ✓ src/components/firstT/UserList4.test.jsx > UserList4 > renders all user cards with correct data 8ms
+ ✓ src/components/firstT/UserList4.test.jsx > UserList4 > renders grid container with correct classes 3ms
+ ✓ src/components/firstT/UserList4.test.jsx > UserList4 > uses user id as key when available 3ms
+ ✓ src/components/firstT/UserList4.test.jsx > UserList4 > falls back to name as key when id is missing 2ms
+ ✓ src/components/firstT/ProfileCard4.test.jsx > ProfileCard4 > renders user card with all provided props 21ms
+ ✓ src/components/firstT/ProfileCard4.test.jsx > ProfileCard4 > displays occupation label correctly 7ms
+ ✓ src/components/firstT/ProfileCard4.test.jsx > ProfileCard4 > renders as article element 3ms
+ ✓ src/components/firstT/ProfileCard4.test.jsx > ProfileCard4 > renders age badge with correct styling 3ms
+ ✓ src/components/firstT/ProfileCard4.test.jsx > ProfileCard4 > renders with different age values 5ms
+ ✓ src/components/firstT/GreetingJS3.test.jsx > GreetingJS3 > renders with default name and coursesCount when no props provided 20ms
+ ✓ src/components/firstT/GreetingJS3.test.jsx > GreetingJS3 > renders with provided name in uppercase 4ms
+ ✓ src/components/firstT/GreetingJS3.test.jsx > GreetingJS3 > displays coursesCount and shows "Active Semester" when coursesCount > 0 3ms
+ ✓ src/components/firstT/GreetingJS3.test.jsx > GreetingJS3 > shows "No Courses Yet" when coursesCount is 0 2ms
+ ✓ src/components/firstT/GreetingJS3.test.jsx > GreetingJS3 > applies correct styling classes 2ms
+ ✓ src/components/firstT/GreetingJS3.test.jsx > GreetingJS3 > renders with both props provided 2ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders with default username "Anonymous" 17ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders with provided username 3ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders ONLINE status when isOnline is true 2ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders OFFLINE status when isOnline is false 2ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > defaults to OFFLINE when isOnline not provided 3ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > shows available to chat message when online 4ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > does not show chat message when offline 4ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > applies green status dot styling when online 3ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > applies red status dot styling when offline 2ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > applies green badge styling when online 2ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > applies red badge styling when offline 1ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders with inline-flex layout 2ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders with correct spacing 2ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders border and shadow styling 1ms
+ ✓ src/components/firstT/UserStatus12.test.jsx > UserStatus12 > renders status dot with aria-hidden 3ms
+ ✓ src/components/firstT/VisibilityController8.test.jsx > VisibilityController8 > renders without crashing 23ms
+ ✓ src/components/firstT/VisibilityController8.test.jsx > VisibilityController8 > renders first ToggleableText with isVisible=true showing text 3ms
+ ✓ src/components/firstT/VisibilityController8.test.jsx > VisibilityController8 > renders second ToggleableText with isVisible=false (renders nothing) 3ms
+ ✓ src/components/firstT/VisibilityController8.test.jsx > VisibilityController8 > renders explanatory text about visibility 4ms
+ ✓ src/components/firstT/VisibilityController8.test.jsx > VisibilityController8 > renders two ToggleableText components 3ms
+ ✓ src/components/firstT/VisibilityController8.test.jsx > VisibilityController8 > applies space-y-2 class to container 2ms
+ ✓ src/components/firstT/ButtonContainer5.test.jsx > ButtonContainer5 > renders all three action buttons 65ms
+ ✓ src/components/firstT/ButtonContainer5.test.jsx > ButtonContainer5 > renders disabled button 5ms
+ ✓ src/components/firstT/ButtonContainer5.test.jsx > ButtonContainer5 > renders descriptive text about console logging 4ms
+ ✓ src/components/firstT/ButtonContainer5.test.jsx > ButtonContainer5 > renders buttons with correct variants 5ms
+ ✓ src/components/firstT/ButtonContainer5.test.jsx > ButtonContainer5 > renders correctly without crashing 3ms
+ ✓ src/components/firstT/ButtonContainer5.test.jsx > ButtonContainer5 > renders proper flexbox layout 3ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders with default title 65ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders with custom title 4ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders empty list when no courses provided 3ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders with default empty courses array 3ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders courses sorted by code 14ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders course code in correct format 4ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders course name 2ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders course credits 2ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > renders all four alert variants 24ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > renders success message correctly 3ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > renders warning message correctly 3ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > renders error message correctly 3ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > renders default info message 3ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > renders four alerts total 3ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > applies space-y-2.5 layout class 2ms
+ ✓ src/components/firstT/AlertContainer9.test.jsx > AlertContainer9 > renders alerts with correct styling 2ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > renders success alert 23ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > renders warning alert 3ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > renders error alert 3ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > renders info alert by default 3ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > applies success styling classes 2ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > applies warning styling classes 1ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > applies error styling classes 1ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > applies info styling classes 1ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > defaults to info styling for unknown type 1ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > renders with role="alert" for accessibility 2ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > renders border-left styling 1ms
+ ✓ src/components/firstT/Alert9.test.jsx > Alert9 > renders type label in uppercase 1ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders guard clause fallback when product is null 21ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders guard clause fallback when product is undefined 2ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders product name 4ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders formatted price 3ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders "In Stock" badge when inStock is true 3ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders "Sold Out" badge when inStock is false 2ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > defaults inStock to true when not provided 2ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders category when provided 2ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > defaults category to "General" when not provided 2ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > applies green styling to "In Stock" badge 2ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > applies gray styling to "Sold Out" badge 2ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders with product card styling 1ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders category badge with correct styling 1ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders with w-64 width constraint 1ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders fallback card with correct styling 1ms
+ ✓ src/components/firstT/ProductCard14.test.jsx > ProductCard14 > renders price as number with two decimals 1ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders all three courses with all details 4ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > applies white background and border styling 2ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders unordered list 1ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > applies code styling classes 1ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > renders with dividers between courses 1ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > maintains order after multiple renders 5ms
+ ✓ src/components/firstT/SortedCourseList15.test.jsx > SortedCourseList15 > shows sort note badge 1ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > renders button with text prop 54ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > applies primary variant styling by default 2ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > applies success variant styling 1ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > applies danger variant styling 1ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > calls onClick callback when clicked 5ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > applies disabled styling when disabled prop is true 1ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > does not call onClick when disabled 2ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > sets type attribute correctly 1ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > defaults to button type 1ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > forwards rest props to button element 1ms
+ ✓ src/components/firstT/ActionButton5.test.jsx > ActionButton5 > applies primary styling for unknown variant 1ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with title prop 63ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with default author 4ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with custom author 2ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders content in article body 2ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders header element 2ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders footer element 1ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders footer with fragment note 1ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with blue header styling 1ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with white content area 2ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with correct content styling 1ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with gray footer styling 1ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > author appears below title in header 3ms
+ ✓ src/components/firstT/ArticleLayout13.test.jsx > ArticleLayout13 > renders with different content 3ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > renders input field 60ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > renders label with correct text 4ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > connects label to input via htmlFor/id 4ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > uses provided id prop 2ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > generates id from label when id not provided 2ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > defaults to text input type 2ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > applies correct type attribute 2ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > applies placeholder with label text 1ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > forwards rest props to input element 2ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > renders with correct styling classes on label 1ms
+ ✓ src/components/firstT/LabeledInput7.test.jsx > LabeledInput7 > renders with correct styling classes on input 1ms
+
+ Test Files  21 passed (21)
+      Tests  200 passed (200)
+   Start at  05:48:23
+   Duration  2.51s (environment 69%, setup 23%, tests 3%, import 3%, worker 1%, transform 1%)
+
